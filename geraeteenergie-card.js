@@ -16,7 +16,7 @@
  * max_devices: 12           # optional, höchstens so viele Geräte zeigen
  * decimals: 2               # optional, feste Nachkommastellen (sonst automatisch)
  *
- * Quelle: https://github.com/bryce2071/geraeteenergie-card (MIT-Lizenz)
+ * Quelle: https://github.com/bryce2071/peBs-geraeteenergie-card (MIT-Lizenz)
  */
 (() => {
   const TAG = "geraeteenergie-card";
