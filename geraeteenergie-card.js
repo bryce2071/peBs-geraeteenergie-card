@@ -795,7 +795,7 @@
   window.customCards = window.customCards || [];
   window.customCards.push({
     type: TAG,
-    name: "Geräteenergie mit Durchschnitt",
+    name: "peBs Geräteenergie mit Durchschnitt",
     description: "Verbrauch heute je Gerät, mit Strich für den Ø der letzten Tage bis zur gleichen Uhrzeit; was darüber liegt, ist rot.",
   });
   console.info(`%c GERAETEENERGIE-CARD %c ${VERSION} `, "color:#fff;background:#488fc2;font-weight:600", "color:#488fc2");

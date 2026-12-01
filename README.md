@@ -14,7 +14,7 @@ interface.*
 
 1. **Einstellungen → Marketplace → Über Link hinzufügen** und
    `https://github.com/bryce2071/peBs-geraeteenergie-card` eintragen (Typ *Dashboard*), dann
-   **Geräteenergie mit Durchschnitt** herunterladen. Die Ressource trägt der Marketplace selbst ein.
+   **peBs Geräteenergie mit Durchschnitt** herunterladen. Die Ressource trägt der Marketplace selbst ein.
 2. Browser bzw. App einmal neu laden. Danach steht die Karte in der Kartenauswahl.
 
 Voraussetzung: Die Geräte sind im Energie-Dashboard unter **Einzelne Geräte** eingetragen – von dort

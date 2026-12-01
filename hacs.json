@@ -1,5 +1,5 @@
 {
-  "name": "Geräteenergie mit Durchschnitt",
+  "name": "peBs Geräteenergie mit Durchschnitt",
   "filename": "geraeteenergie-card.js",
   "render_readme": true,
   "homeassistant": "2025.1.0"
