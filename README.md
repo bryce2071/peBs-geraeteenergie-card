@@ -52,6 +52,10 @@ Alle außer `max_devices` und `decimals` auch im Bearbeiten-Dialog.
   angebrochene Stunde anteilig). Tage ohne Daten zählen nicht mit („nur x Tage mit Daten“).
 - Die Karte lädt kurz nach jedem 5-Minuten-Raster neu. Ein Tipp auf ein Gerät öffnet seinen Verlauf.
 
+## Markieren und kopieren
+
+Texte und Zahlen lassen sich markieren – am Handy lange antippen, am Rechner mit der Maus ziehen oder doppelt klicken – und dann wie gewohnt kopieren. Home Assistant sperrt das im Dashboard sonst. Solange etwas markiert ist, aktualisiert sich die Karte nicht, damit die Markierung bleibt; danach holt sie es nach. Ein Tipp auf eine Zeile öffnet wie bisher die Details – nur nicht am Ende einer Markierung.
+
 ## Hinweise
 
 - Wer die Datei vorher von Hand eingebunden hatte (`/local/geraeteenergie-card.js`), entfernt diese
